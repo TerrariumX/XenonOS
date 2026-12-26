@@ -1,10 +1,10 @@
 # CosmikOS with Catalyst Kernel
 <p align="center">
   <img 
-    src="WebUI/WebUI040Splash.png"
+    src="WebUI/WebUI041Splash.png"
   >
   <img 
-    src="WebUI/WebUI040.png"
+    src="WebUI/WebUI041.png"
   >
 </p>
 
